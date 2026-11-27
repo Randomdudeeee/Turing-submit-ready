@@ -11,7 +11,9 @@ Nothing needed as long as JDK is present, using only standard java library<br>
 offline dependencies: none<br>
 
 Start the project by opening a terminal in the project folder and compile everything:   <br>
+
 javac --release 8 Command.java Status.java Tape.java Instruction.java ProgramException.java Reader.java Interpreter.java CLI.java<br>
+
 If you see an UnsupportedClassVersionError, delete all .class files and compile again with the command above.<br>
 Compiled with --release 8, so it also runs on newer Java versions<br>
 Run: java CLI<br>
@@ -49,12 +51,12 @@ Steps: total steps executed since the last reset.<br>
 
 Program Commands:
 
-LEFT	        :Move the head one cell left. At position 0 it stays put (still one step).
-RIGHT	        :Move the head one cell right.
-WRITE s	        :Replace the current cell with symbol s. WRITE _ erases it.
-IF s GOTO label	:If the current cell equals s, jump to label. Otherwise continue.
-GOTO label	    :Jump to label.
-HALT	        :Stop successfully.
+LEFT	        : Move the head one cell left. At position 0 it stays put (still one step). <br>
+RIGHT	        : Move the head one cell right.<br>
+WRITE s	        : Replace the current cell with symbol s. WRITE _ erases it.<br>
+IF s GOTO label	: If the current cell equals s, jump to label. Otherwise continue.<br>
+GOTO label	    : Jump to label.<br>
+HALT	        : Stop successfully.<br>
 
 Rules:
 
@@ -74,21 +76,21 @@ are rejected.<br>
 
 Files:
 
-File	                 Role
-Command.java	         Enum of the six commands.<br>
-Instruction.java	     One program line as data: command, symbol, jump target.<br>
-Reader.java	             Reads and validates the program file and resolves labels.<br>
-ProgramException.java	 Validation error carrying the line number and reason.<br>
-Tape.java	             The cells and the head: read, write, left, right.<br>
-Status.java	             Enum of RUNNING, HALTED, ERROR, LIMIT_REACHED.<br>
-Interpreter.java	     Program counter, step count, limit, status; step, run, reset.<br>
-CLI.java	             The menu, input handling and the configuration display.<br>
-ErrorTest.java           Error testing file.<br>
-MachineTest.java         Machine testing file.<br>
-example.txt              Sample text provided by the spec.<br>
-test_record.md           Records of the different tests done.<br>
-design_and_disclosure.md The design of the project and ai disclosure.<br>
-README                   README<br>
+File	                 Role <br>
+Command.java	         - Enum of the six commands.<br>
+Instruction.java	     - One program line as data: command, symbol, jump target.<br>
+Reader.java	             - Reads and validates the program file and resolves labels.<br>
+ProgramException.java	 - Validation error carrying the line number and reason.<br>
+Tape.java	             - The cells and the head: read, write, left, right.<br>
+Status.java	             - Enum of RUNNING, HALTED, ERROR, LIMIT_REACHED.<br>
+Interpreter.java	     - Program counter, step count, limit, status; step, run, reset.<br>
+CLI.java	             - The menu, input handling and the configuration display.<br>
+ErrorTest.java           - Error testing file.<br>
+MachineTest.java         - Machine testing file.<br>
+example.txt              - Sample text provided by the spec.<br>
+test_record.md           - Records of the different tests done.<br>
+design_and_disclosure.md - The design of the project and ai disclosure.<br>
+README                   - README<br>
 
 Limits:
 
