@@ -2,14 +2,14 @@ Overview:
 
 The simulator is split into small classes so that parsing, machine state and execution can each be changed without touching the others.
 
-Command:	        Enum of the six commands.
-Instruction:	    One program line as plain data: a command, a symbol (or a space if none), and a jump target label (or null).
-Reader:             Reads the program file, validates all of it, and produces the instruction list and the label table.
-ProgramException	A validation error that carries the source line number and a reason.
-Tape	            The cells and the head position, with read, write, left and right. It knows nothing about instructions.
-Status	            Enum: RUNNING, HALTED, ERROR, LIMIT_REACHED.
-Interpreter	        The program counter, step count, step limit and status; step(), run() and reset().
-CLI	                Input and output only: the menu, input checks and the configuration display.
+Command:	        : Enum of the six commands. <br>
+Instruction:	    : One program line as plain data: a command, a symbol (or a space if none), and a jump target label (or null).<br>
+Reader:             : Reads the program file, validates all of it, and produces the instruction list and the label table.<br>
+ProgramException	: A validation error that carries the source line number and a reason.<br>
+Tape	            : The cells and the head position, with read, write, left and right. It knows nothing about instructions.<br>
+Status	            : Enum: RUNNING, HALTED, ERROR, LIMIT_REACHED.<br>
+Interpreter	        : The program counter, step count, step limit and status; step(), run() and reset().<br>
+CLI	                : Input and output only: the menu, input checks and the configuration display.<br>
 
 Machine state:
 
