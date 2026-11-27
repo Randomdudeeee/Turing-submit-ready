@@ -75,20 +75,20 @@ are rejected.<br>
 Files:
 
 File	                 Role
-Command.java	         Enum of the six commands.
-Instruction.java	     One program line as data: command, symbol, jump target.
-Reader.java	             Reads and validates the program file and resolves labels.
-ProgramException.java	 Validation error carrying the line number and reason.
-Tape.java	             The cells and the head: read, write, left, right.
-Status.java	             Enum of RUNNING, HALTED, ERROR, LIMIT_REACHED.
-Interpreter.java	     Program counter, step count, limit, status; step, run, reset.
-CLI.java	             The menu, input handling and the configuration display.
-ErrorTest.java           Error testing file.
-MachineTest.java         Machine testing file.
-example.txt              Sample text provided by the spec.
-test_record.md           Records of the different tests done.
-design_and_disclosure.md The design of the project and ai disclosure.
-README                   README
+Command.java	         Enum of the six commands.<br>
+Instruction.java	     One program line as data: command, symbol, jump target.<br>
+Reader.java	             Reads and validates the program file and resolves labels.<br>
+ProgramException.java	 Validation error carrying the line number and reason.<br>
+Tape.java	             The cells and the head: read, write, left, right.<br>
+Status.java	             Enum of RUNNING, HALTED, ERROR, LIMIT_REACHED.<br>
+Interpreter.java	     Program counter, step count, limit, status; step, run, reset.<br>
+CLI.java	             The menu, input handling and the configuration display.<br>
+ErrorTest.java           Error testing file.<br>
+MachineTest.java         Machine testing file.<br>
+example.txt              Sample text provided by the spec.<br>
+test_record.md           Records of the different tests done.<br>
+design_and_disclosure.md The design of the project and ai disclosure.<br>
+README                   README<br>
 
 Limits:
 
