@@ -67,6 +67,8 @@ Purpose: <br>
 - generating test programs
 - drafts for different non-code areas
 
+- Sample programs (unaryadd.txt, palincheck.txt, twosComplement.txt): I designed the algorithms while AI converted them to this simulator's format, fixed label typos and bugs (all-zeros case in twosComplement), and tested them. and.txt: written by me. <br>
+
 Affected components:
 - Command, Tape, Instruction, Status: written by me; AI explained concepts and reviewed my code.
 - Interpreter: written by me with AI hints and review (limit/error ordering, guard check).
