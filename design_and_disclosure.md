@@ -10,6 +10,10 @@ Tape	            : The cells and the head position, with read, write, left and r
 Status	            : Enum: RUNNING, HALTED, ERROR, LIMIT_REACHED.<br>
 Interpreter	        : The program counter, step count, step limit and status; step(), run() and reset().<br>
 CLI	                : Input and output only: the menu, input checks and the configuration display.<br>
+unaryadd.txt        : sample program
+palincheck.txt      : sample program
+and.txt             : sample program
+twosComplement.txt  : sample program
 
 Machine state:
 

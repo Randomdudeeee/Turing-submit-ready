@@ -90,6 +90,10 @@ MachineTest.java         - Machine testing file.<br>
 example.txt              - Sample text provided by the spec.<br>
 test_record.md           - Records of the different tests done.<br>
 design_and_disclosure.md - The design of the project and ai disclosure.<br>
+unaryadd.txt             - sample program
+palincheck.txt           - sample program
+and.txt                  - sample program
+twosComplement.txt       - sample program
 README                   - README<br>
 
 Limits:
