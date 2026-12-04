@@ -14,8 +14,14 @@ Start the project by opening a terminal in the project folder and compile everyt
 
 javac CLI.java<br>
 
+javac --release 8 Command.java Status.java Tape.java Instruction.java ProgramException.java Reader.java Interpreter.java CLI.java
+java CLI<br>
+This is an alternative compile method.<br>
+If "javac" is not recognized, install a JDK (a runtime alone has no compiler) or call javac by its full path.<br>
+If javac reports "invalid flag: --release", you are on JDK 8; remove "--release 8" and run: javac Command.java Status.java Tape.java Instruction.java ProgramException.java Reader.java Interpreter.java CLI.java<br>
 If you see an UnsupportedClassVersionError, delete all .class files and compile again with the command above.<br>
 Compiled with --release 8, so it also runs on newer Java versions<br>
+
 Run: java CLI<br>
 Program files are found relative to the folder you run from, so run it in this folder and type example.txt to load the sample.<br>
 
