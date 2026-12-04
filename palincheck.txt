@@ -1,0 +1,49 @@
+finder: IF A GOTO writea
+IF B GOTO writeb
+IF C GOTO writec
+IF X GOTO accept
+GOTO reject
+ 
+writea: WRITE X
+GOTO finda
+finda: RIGHT
+IF _ GOTO checka
+IF X GOTO checka
+GOTO finda
+checka: LEFT
+IF A GOTO crossing
+IF X GOTO accept
+GOTO reject
+ 
+writeb: WRITE X
+GOTO findb
+findb: RIGHT
+IF _ GOTO checkb
+IF X GOTO checkb
+GOTO findb
+checkb: LEFT
+IF B GOTO crossing
+IF X GOTO accept
+GOTO reject
+ 
+writec: WRITE X
+GOTO findc
+findc: RIGHT
+IF _ GOTO checkc
+IF X GOTO checkc
+GOTO findc
+checkc: LEFT
+IF C GOTO crossing
+IF X GOTO accept
+GOTO reject
+ 
+accept: HALT
+reject: HALT
+ 
+crossing: WRITE X
+GOTO back
+back: LEFT
+IF X GOTO next
+GOTO back
+next: RIGHT
+GOTO finder

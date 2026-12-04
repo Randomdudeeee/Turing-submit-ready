@@ -1,0 +1,21 @@
+firstcheck: IF T GOTO Tsecondcheck
+IF F GOTO FNdecide
+RIGHT
+GOTO Null
+Tsecondcheck: RIGHT
+IF T GOTO Tdecide
+IF F GOTO Fdecide
+GOTO Null
+Tdecide: RIGHT
+WRITE T
+HALT
+FNdecide: RIGHT
+RIGHT 
+WRITE F
+HALT
+Fdecide: RIGHT
+WRITE F
+HALT
+Null: RIGHT
+WRITE N
+HALT
